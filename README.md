@@ -54,9 +54,9 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-F4A6C0?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-LINKEDIN)
-[![Instagram](https://img.shields.io/badge/Instagram-C2557F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/SEU-INSTA)
-[![Email](https://img.shields.io/badge/Email-B794F4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-F4A6C0?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caroline-rosa-alberton/)
+[![Instagram](https://img.shields.io/badge/Instagram-C2557F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/carolinealberton)
+[![Email](https://img.shields.io/badge/Email-B794F4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carolinealberton62@gmail.com)
 
 <br>
 
