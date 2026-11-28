@@ -21,8 +21,7 @@
 <img src="./sec-projetos.svg" alt="o que estou construindo" width="100%">
 
 - [ ] 🧾 Leitor de **XML de NF-e/NFS-e** que consolida tudo em planilha
-- [ ] 📑 Conferência automática de arquivos **SPED**
-- [ ] 🏦 **Conciliação** de extrato bancário x lançamentos
+- [ ] 📑 Conferência automática
 - [ ] 📅 Painel de **prazos de obrigações** com alertas
 - [ ] 📁 Organização e renomeação automática de **documentos dos clientes**
 
