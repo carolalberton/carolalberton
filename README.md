@@ -32,12 +32,12 @@
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-F4A6C0?style=for-the-badge&logo=python&logoColor=white)
-#![Pandas](https://img.shields.io/badge/Pandas-C2557F?style=for-the-badge&logo=pandas&logoColor=white)
+<!-- ![Pandas](https://img.shields.io/badge/Pandas-C2557F?style=for-the-badge&logo=pandas&logoColor=white) -->
 ![Excel](https://img.shields.io/badge/Excel-CDB4F0?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-#![VBA](https://img.shields.io/badge/VBA-E8A0BF?style=for-the-badge&logo=microsoftoffice&logoColor=white)
+<!-- ![VBA](https://img.shields.io/badge/VBA-E8A0BF?style=for-the-badge&logo=microsoftoffice&logoColor=white) -->
 ![SQL](https://img.shields.io/badge/SQL-B794F4?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2A7C8?style=for-the-badge&logo=powerbi&logoColor=white)
-#![Power Automate](https://img.shields.io/badge/Power_Automate-D98FB5?style=for-the-badge&logo=powerautomate&logoColor=white)
+<!-- ![Power Automate](https://img.shields.io/badge/Power_Automate-D98FB5?style=for-the-badge&logo=powerautomate&logoColor=white) -->
 ![Git](https://img.shields.io/badge/Git-E59AC1?style=for-the-badge&logo=git&logoColor=white)
 
 <br>
