@@ -31,11 +31,13 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-F4A6C0?style=for-the-badge&logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-CDB4F0?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-B794F4?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2A7C8?style=for-the-badge&logo=powerbi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-E59AC1?style=for-the-badge&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-F9A8C9?style=for-the-badge&logo=python&logoColor=white) 
+![Excel](https://img.shields.io/badge/Excel-EDA4D2?style=for-the-badge&logo=microsoftexcel&logoColor=white) 
+![SQL](https://img.shields.io/badge/SQL-DCA0DE?style=for-the-badge&logo=postgresql&logoColor=white) 
+![Power BI](https://img.shields.io/badge/Power_BI-C9A0EA?style=for-the-badge&logo=powerbi&logoColor=white) 
+![Git](https://img.shields.io/badge/Git-B79BF0?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
 
 <br>
 
