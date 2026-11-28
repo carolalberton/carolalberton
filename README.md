@@ -32,7 +32,6 @@
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-F4A6C0?style=for-the-badge&logo=python&logoColor=white)
-
 ![Excel](https://img.shields.io/badge/Excel-CDB4F0?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-B794F4?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2A7C8?style=for-the-badge&logo=powerbi&logoColor=white)
